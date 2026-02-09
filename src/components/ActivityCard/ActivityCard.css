@@ -1,0 +1,220 @@
+.activity-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.activity-card:hover {
+    border-color: var(--activity-color);
+    box-shadow: 0 0 20px rgba(var(--activity-color), 0.1);
+}
+
+.activity-main {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.25rem;
+    cursor: pointer;
+}
+
+.activity-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 14px;
+    flex-shrink: 0;
+}
+
+.activity-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.activity-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.activity-header h4 {
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+.activity-badges {
+    display: flex;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.activity-time,
+.activity-cost {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.35rem 0.75rem;
+    border-radius: 8px;
+    font-size: 0.8125rem;
+    font-weight: 500;
+}
+
+.activity-time {
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text-secondary);
+}
+
+.activity-cost.badge-economy {
+    background: rgba(56, 239, 125, 0.15);
+    color: var(--budget-economy);
+}
+
+.activity-cost.badge-moderate {
+    background: rgba(255, 215, 0, 0.15);
+    color: var(--budget-moderate);
+}
+
+.activity-cost.badge-luxury {
+    background: rgba(245, 87, 108, 0.15);
+    color: var(--budget-luxury);
+}
+
+.activity-description {
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+}
+
+.activity-location {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.activity-location svg {
+    flex-shrink: 0;
+}
+
+.expand-btn {
+    padding: 0.5rem;
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.expand-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: var(--text-primary);
+}
+
+/* Expanded Details */
+.activity-details {
+    padding: 0 1.25rem 1.25rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    margin-top: 0.5rem;
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+}
+
+.detail-item svg {
+    color: var(--text-muted);
+    flex-shrink: 0;
+    margin-top: 0.125rem;
+}
+
+.detail-item.tip {
+    padding: 0.75rem 1rem;
+    background: rgba(255, 215, 0, 0.08);
+    border-radius: 10px;
+    color: var(--budget-moderate);
+}
+
+.detail-item.tip svg {
+    color: var(--budget-moderate);
+}
+
+.alternative-box {
+    padding: 1rem;
+    background: rgba(102, 126, 234, 0.08);
+    border: 1px solid rgba(102, 126, 234, 0.2);
+    border-radius: 12px;
+}
+
+.alternative-box h5 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.alternative-box p {
+    font-size: 0.9375rem;
+    margin-bottom: 0.25rem;
+}
+
+.alt-cost {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--budget-economy);
+}
+
+.activity-image {
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 0.5rem;
+}
+
+.activity-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .activity-main {
+        flex-wrap: wrap;
+        padding: 1rem;
+    }
+
+    .activity-header {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    .activity-badges {
+        width: 100%;
+    }
+
+    .expand-btn {
+        position: absolute;
+        top: 1rem;
+        right: 1rem;
+    }
+
+    .activity-card {
+        position: relative;
+    }
+}

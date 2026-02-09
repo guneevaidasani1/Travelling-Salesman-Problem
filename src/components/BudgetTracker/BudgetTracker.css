@@ -1,0 +1,84 @@
+.budget-tracker {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    min-width: 250px;
+}
+
+.budget-summary {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.budget-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.stat-label {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.stat-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.stat-value.safe {
+    color: var(--budget-economy);
+}
+
+.stat-value.warning {
+    color: var(--budget-moderate);
+}
+
+.stat-value.danger {
+    color: var(--budget-luxury);
+}
+
+.budget-divider {
+    width: 1px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.budget-bar {
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.budget-bar-fill {
+    height: 100%;
+    border-radius: 3px;
+}
+
+.budget-bar-fill.safe {
+    background: linear-gradient(90deg, #11998e, #38ef7d);
+}
+
+.budget-bar-fill.warning {
+    background: linear-gradient(90deg, #f7971e, #ffd200);
+}
+
+.budget-bar-fill.danger {
+    background: linear-gradient(90deg, #fa709a, #f5576c);
+}
+
+.budget-percent {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-align: right;
+}
+
+@media (max-width: 768px) {
+    .budget-tracker {
+        min-width: 100%;
+    }
+}
